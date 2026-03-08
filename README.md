@@ -249,17 +249,5 @@ A: 可以：
 - 完善文档
 - 提供更多的岩石数据集
 
-## 许可证
 
-本项目采用MIT许可证，详见LICENSE文件。
 
-## 联系方式
-
-如有问题或建议，请通过以下方式联系：
-
-- 邮箱：your-email@example.com
-- GitHub：https://github.com/your-username/resnet50-rock-classification
-
----
-
-**注**：本项目仅供学习和研究使用，如有商业用途请联系作者。

@@ -138,3 +138,6 @@ $RECYCLE.BIN/
 ._*
 .Spotlight-V100
 .Trashes._logger_
+
+# 岩石数据集
+data_rocks/
