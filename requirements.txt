@@ -1,0 +1,8 @@
+torch==2.7.1
+torchvision==0.22.1
+# numpy 版本受 Python 版本影响较大，这里不固定版本，使用已安装/自动解析的版本即可
+matplotlib==3.10.3
+pillow==11.1.0
+fastapi==0.115.6
+uvicorn==0.34.0
+python-multipart==0.0.20

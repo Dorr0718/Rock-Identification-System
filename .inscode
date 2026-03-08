@@ -1,0 +1,4 @@
+run = "pip install -r requirements.txt && python resnet50_pytorch.py"
+is_html = false
+is_resident = false
+is_gui = false
